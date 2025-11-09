@@ -1,4 +1,4 @@
-# ESP LED Controller - Voice-Controlled IoT Car
+Voice-Controlled IoT Car
 
 A sophisticated Android application for controlling an ESP8266-based car using voice commands and a digital joystick. Features **multi-user voice authentication** with MFCC-based speaker identification and **offline command recognition** using advanced signal processing.
 
